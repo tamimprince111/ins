@@ -1,0 +1,45 @@
+*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+
+}
+
+
+ div{
+    height: 500px;
+    width: 1200px;
+    background-color: rgb(8, 51, 53);
+}
+
+
+@media screen and (max-width: 992px) {
+    div{
+        background-color: rgb(9, 185, 62);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    div{
+        background-color: rgb(26, 58, 199);
+    }
+}
+
+
+@media screen and (max-width: 398px) {
+    div{
+        background-color: rgb(140, 9, 216);
+    }
+}
+
+@media screen and (max-width: 152px) {
+    div{
+        background-color: rgb(212, 16, 108);
+    }
+}
+
+
+
+
